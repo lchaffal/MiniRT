@@ -1,3 +1,5 @@
+Ray tracing made from scratch in C
+
 A sunset
 <img src="https://github.com/user-attachments/files/35674573/sunset.bmp" alt="sunset">
 Playing with multiple light sources
